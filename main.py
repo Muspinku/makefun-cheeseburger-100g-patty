@@ -56,5 +56,7 @@ def main():
     return 0
 
 
+# Revision (finisher audit): entrypoint guard kept explicit so importing
+# this module never writes the entry file as a side effect.
 if __name__ == "__main__":
     sys.exit(main())

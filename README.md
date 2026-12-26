@@ -31,3 +31,9 @@ Entry for the make.fun
 bounty: free entry, $2 prize pool, 10 paid places, one line of
 1–160 characters judged on the recipe itself. Built by
 [@muspinku](https://make.fun) — small line, full burger.
+
+## make.fun live badges
+
+![make.fun](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27.svg)
+![rank](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27/Muspinku/makefun-cheeseburger-100g-patty/rank.svg)
+![reward](https://make.fun/badge/u-quiet-lynx-90-1758-one-line-cheeseburger-recipe-73509a27/Muspinku/makefun-cheeseburger-100g-patty/reward.svg)
